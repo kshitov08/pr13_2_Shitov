@@ -1,0 +1,10 @@
+C:\Users\305-1\Desktop\Shitov PR-21\pr13_2_Shitov\bin\Debug\pr13_2_Shitov.exe.config
+C:\Users\305-1\Desktop\Shitov PR-21\pr13_2_Shitov\bin\Debug\pr13_2_Shitov.exe
+C:\Users\305-1\Desktop\Shitov PR-21\pr13_2_Shitov\bin\Debug\pr13_2_Shitov.pdb
+C:\Users\305-1\Desktop\Shitov PR-21\pr13_2_Shitov\obj\Debug\pr13_2_Shitov.csproj.AssemblyReference.cache
+C:\Users\305-1\Desktop\Shitov PR-21\pr13_2_Shitov\obj\Debug\pr13_2_Shitov.Properties.Resources.resources
+C:\Users\305-1\Desktop\Shitov PR-21\pr13_2_Shitov\obj\Debug\pr13_2_Shitov.csproj.GenerateResource.cache
+C:\Users\305-1\Desktop\Shitov PR-21\pr13_2_Shitov\obj\Debug\pr13_2_Shitov.csproj.CoreCompileInputs.cache
+C:\Users\305-1\Desktop\Shitov PR-21\pr13_2_Shitov\obj\Debug\pr13_2_Shitov.exe
+C:\Users\305-1\Desktop\Shitov PR-21\pr13_2_Shitov\obj\Debug\pr13_2_Shitov.pdb
+C:\Users\305-1\Desktop\Shitov PR-21\pr13_2_Shitov\obj\Debug\pr13_2_Shitov.Form1.resources
